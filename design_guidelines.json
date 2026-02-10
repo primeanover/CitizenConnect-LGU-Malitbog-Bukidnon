@@ -1,0 +1,155 @@
+{
+  "identity": {
+    "designer": "E1",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King.",
+    "anti_patterns": [
+      "No generic 'Government Blue' overload",
+      "No centered-everything layouts",
+      "No default Shadcn styling",
+      "No 'Inter' for headings"
+    ]
+  },
+  "theme": {
+    "mode": "light",
+    "mood": "Organic, Trustworthy, Efficient, Modern Civic",
+    "inspiration": "Swiss Design meets Tropical Nature"
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#1B4D3E",
+        "foreground": "#FFFFFF",
+        "description": "Deep Forest Green - Represents Malitbog's lush mountains and nature"
+      },
+      "secondary": {
+        "DEFAULT": "#D4AF37",
+        "foreground": "#1A1A1A",
+        "description": "Golden Harvest - Represents agriculture and nobility"
+      },
+      "accent": {
+        "DEFAULT": "#006D77",
+        "foreground": "#FFFFFF",
+        "description": "River Blue - Represents the Malitbog River"
+      },
+      "background": "#F9F9F7",
+      "surface": "#FFFFFF",
+      "text": {
+        "primary": "#1A1A1A",
+        "secondary": "#4A4A4A",
+        "muted": "#71717A"
+      },
+      "border": "#E2E2E2",
+      "success": "#2D6A4F",
+      "warning": "#E9C46A",
+      "error": "#E63946"
+    },
+    "gradients": {
+      "hero": "linear-gradient(135deg, #1B4D3E 0%, #006D77 100%)",
+      "subtle": "linear-gradient(to bottom, #F9F9F7, #FFFFFF)"
+    }
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["600", "700", "800"],
+      "tracking": "-0.02em",
+      "description": "Modern, geometric but friendly. Use for all H1-H6."
+    },
+    "body": {
+      "family": "Public Sans, sans-serif",
+      "weights": ["400", "500"],
+      "description": "Optimized for interfaces and government data. Highly legible."
+    },
+    "mono": {
+      "family": "JetBrains Mono, monospace",
+      "description": "Use for reference numbers, codes, and technical data."
+    }
+  },
+  "layout_strategy": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_padding": "py-20 md:py-32",
+      "element_gap": "gap-8 md:gap-12",
+      "internal_padding": "p-6 md:p-8"
+    },
+    "grid_system": {
+      "bento": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "dashboard": "grid grid-cols-12 gap-6"
+    },
+    "radius": {
+      "default": "rounded-xl",
+      "large": "rounded-2xl",
+      "small": "rounded-lg"
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "h-12 px-8 rounded-full font-semibold transition-all duration-300",
+      "primary": "bg-primary text-white hover:bg-primary/90 hover:scale-[1.02] shadow-lg shadow-primary/20",
+      "secondary": "bg-white text-primary border border-primary/20 hover:border-primary hover:bg-primary/5",
+      "ghost": "hover:bg-primary/5 text-primary"
+    },
+    "cards": {
+      "style": "bg-white border border-border/60 shadow-sm hover:shadow-md transition-shadow duration-300 rounded-xl overflow-hidden",
+      "service_card": "p-8 flex flex-col items-start gap-4 hover:border-primary/50 group"
+    },
+    "inputs": {
+      "style": "h-12 bg-background border-input focus:ring-2 focus:ring-primary/20 focus:border-primary rounded-lg"
+    },
+    "navigation": {
+      "style": "fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-white/20 transition-all duration-300"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(27, 77, 62, 0.08)",
+      "glow": "0 0 20px rgba(212, 175, 55, 0.3)"
+    },
+    "textures": {
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+    }
+  },
+  "images": {
+    "hero_landscape": {
+      "url": "https://images.unsplash.com/photo-1633936280678-48db240c072d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHw0fHxCdWtpZG5vbiUyMGx1c2glMjBncmVlbiUyMG1vdW50YWluJTIwbGFuZHNjYXBlJTIwUGhpbGlwcGluZXN8ZW58MHx8fHwxNzcwNzYzNzY3fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Malitbog Bukidnon lush landscape",
+      "usage": "Hero background or section divider"
+    },
+    "community": {
+      "url": "https://images.unsplash.com/photo-1559925071-ac7b1461996e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwyfHxmaWxpcGlubyUyMGNpdGl6ZW5zJTIwY29tbXVuaXR5JTIwc21pbGluZyUyMGdyb3VwfGVufDB8fHx8MTc3MDc2Mzc2OHww&ixlib=rb-4.1.0&q=85",
+      "alt": "Filipino community gathering",
+      "usage": "Community/About section"
+    },
+    "municipal_hall": {
+      "url": "https://images.unsplash.com/photo-1592119482011-230afaca83ee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBnb3Zlcm5tZW50JTIwYnVpbGRpbmclMjBwaGlsaXBwaW5lcyUyMGV4dGVyaW9yfGVufDB8fHx8MTc3MDc2Mzc2OXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Malitbog Municipal Hall",
+      "usage": "Contact page or footer background"
+    },
+    "agriculture": {
+      "url": "https://images.unsplash.com/photo-1609554259810-ad331c1a9519?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxmaWxpcGlubyUyMGZhcm1lciUyMGluJTIwcmljZSUyMGZpZWxkJTIwYWdyaWN1bHR1cmV8ZW58MHx8fHwxNzcwNzYzNzcwfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Local agriculture",
+      "usage": "Services or economic highlights"
+    }
+  },
+  "accessibility": {
+    "contrast_check": "Ensure 4.5:1 ratio for normal text, 3:1 for large text.",
+    "focus_states": "Visible focus rings on all interactive elements (ring-2 ring-primary ring-offset-2).",
+    "aria": "Use aria-labels on icon-only buttons. Use semantic HTML (nav, main, footer, article)."
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' for icons.",
+    "Install 'framer-motion' for animations.",
+    "Use 'Manrope' for all Headings and 'Public Sans' for body text. Import from Google Fonts.",
+    "Implement the 'Bento' grid layout for the Services section on the landing page.",
+    "Use the Deep Forest Green (#1B4D3E) as the primary brand color.",
+    "Ensure all forms use Shadcn UI components but styled with rounded-lg and specific border colors.",
+    "Add 'data-testid' to all interactive elements."
+  ],
+  "universal_guidelines": [
+    "Do not use generic gradients.",
+    "Avoid 'Inter' font for headings.",
+    "Use generous spacing (py-20, gap-8).",
+    "Ensure mobile responsiveness (stack grids on small screens).",
+    "Use 'sonner' for toast notifications."
+  ]
+}
