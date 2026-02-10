@@ -82,7 +82,7 @@
   }
 
   .service-card {
-    @apply card-custom p-8 flex flex-col items-start gap-4 hover:border-[#1B4D3E]/50 group cursor-pointer;
+    @apply card-custom p-8 flex flex-col items-start gap-4 hover:border-[#1B4D3E]/50 cursor-pointer;
   }
 
   .input-custom {
