@@ -11,7 +11,10 @@ import {
   CheckCircle,
   Clock,
   Shield,
-  ChevronRight
+  ChevronRight,
+  ExternalLink,
+  Heart,
+  Sparkles
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Navbar } from '@/components/Navbar';
@@ -427,6 +430,50 @@ export const HomePage = () => {
               </Link>
             </motion.div>
           </div>
+        </div>
+      </section>
+
+      {/* J.E.D.I. Mission Section */}
+      <section className="py-16 bg-white border-t border-[#E2E2E2]" data-testid="jedi-mission-section">
+        <div className="container-custom">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="max-w-4xl mx-auto"
+          >
+            <div className="card-custom p-8 md:p-12 bg-gradient-to-br from-[#F9F9F7] to-white border-[#1B4D3E]/10">
+              <div className="flex flex-col md:flex-row items-start gap-6">
+                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#1B4D3E] to-[#006D77] flex items-center justify-center flex-shrink-0">
+                  <Sparkles className="w-8 h-8 text-white" />
+                </div>
+                <div className="flex-1">
+                  <div className="flex items-center gap-2 mb-3">
+                    <Heart className="w-5 h-5 text-[#D4AF37]" />
+                    <span className="text-sm font-semibold text-[#1B4D3E] uppercase tracking-wide">
+                      Our Commitment to You
+                    </span>
+                  </div>
+                  <p className="text-[#4A4A4A] leading-relaxed mb-6">
+                    This platform is driven by a vision for ethical, transparent, and resilient governance. 
+                    To learn more about the mission, values, and the <strong className="text-[#1B4D3E]">'J.E.D.I.'</strong> framework 
+                    guiding this digital transformation for the people of Malitbog, please visit the Jedi Angel AI chat site.
+                  </p>
+                  <a
+                    href="https://jediangel.ph"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#1B4D3E] text-white rounded-full font-semibold hover:bg-[#1B4D3E]/90 hover:scale-[1.02] transition-all duration-300 shadow-lg"
+                    style={{ boxShadow: '0 4px 20px -2px rgba(27, 77, 62, 0.3)' }}
+                    data-testid="jedi-angel-link"
+                  >
+                    <span>Visit jediangel.ph</span>
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 
